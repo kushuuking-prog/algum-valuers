@@ -16,376 +16,208 @@
             --text-muted: #64748b;
             --white: #ffffff;
         }
-
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-            font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
-        }
-
-        body {
-            color: var(--text-dark);
-            line-height: 1.6;
-            scroll-behavior: smooth;
-        }
-
-        .top-bar {
-            background: var(--primary-dark);
-            color: var(--white);
-            padding: 8px 6%;
-            font-size: 0.85rem;
-            display: flex;
-            justify-content: space-between;
-            flex-wrap: wrap;
-            gap: 10px;
-        }
-
-        .top-bar a {
-            color: var(--white);
-            text-decoration: none;
-        }
-
-        header {
-            background: var(--white);
-            padding: 12px 6%;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            box-shadow: 0 2px 10px rgba(0,0,0,0.06);
-            position: sticky;
-            top: 0;
-            z-index: 1000;
-        }
-
-        .brand {
-            display: flex;
-            align-items: center;
-            gap: 12px;
-            text-decoration: none;
-        }
-
-        .brand img {
-            height: 58px;
-            width: auto;
-            object-fit: contain;
-        }
-
-        nav ul {
-            list-style: none;
-            display: flex;
-            gap: 26px;
-            align-items: center;
-        }
-
-        nav a {
-            text-decoration: none;
-            color: var(--text-dark);
-            font-weight: 600;
-            font-size: 0.95rem;
-            transition: color 0.2s;
-        }
-
-        nav a:hover {
-            color: var(--primary);
-        }
-
-        .nav-cta {
-            background: var(--primary);
-            color: var(--white) !important;
-            padding: 10px 20px;
-            border-radius: 6px;
-            transition: background 0.2s;
-        }
-
-        .nav-cta:hover {
-            background: var(--accent);
-            color: var(--primary-dark) !important;
-        }
-
-        .hero {
-            background: linear-gradient(135deg, rgba(18, 56, 97, 0.93), rgba(27, 82, 140, 0.88)),
-                        url('https://unsplash.com') center/cover;
-            color: var(--white);
-            padding: 105px 6%;
-            text-align: center;
-        }
-
-        .hero-badge {
-            display: inline-block;
-            background: rgba(247, 183, 24, 0.18);
-            color: var(--accent);
-            border: 1px solid var(--accent);
-            padding: 5px 14px;
-            border-radius: 20px;
-            font-size: 0.82rem;
-            font-weight: 700;
-            letter-spacing: 0.5px;
-            text-transform: uppercase;
-            margin-bottom: 18px;
-        }
-
-        .hero h1 {
-            font-size: 2.75rem;
-            font-weight: 800;
-            margin-bottom: 18px;
-            max-width: 820px;
-            margin-left: auto;
-            margin-right: auto;
-            line-height: 1.2;
-        }
-
-        .hero p {
-            font-size: 1.12rem;
-            max-width: 680px;
-            margin: 0 auto 34px;
-            color: #e2e8f0;
-        }
-
-        .hero-buttons {
-            display: flex;
-            gap: 15px;
-            justify-content: center;
-            flex-wrap: wrap;
-        }
-
-        .btn-gold {
-            background: var(--accent);
-            color: var(--primary-dark);
-            padding: 14px 30px;
-            text-decoration: none;
-            font-weight: 700;
-            border-radius: 6px;
-            transition: background 0.2s;
-        }
-
-        .btn-gold:hover {
-            background: var(--accent-hover);
-        }
-
-        .btn-outline {
-            border: 2px solid var(--white);
-            color: var(--white);
-            padding: 12px 28px;
-            text-decoration: none;
-            font-weight: 600;
-            border-radius: 6px;
-            transition: all 0.2s;
-        }
-
-        .btn-outline:hover {
-            background: var(--white);
-            color: var(--primary);
-        }
-
-        section {
-            padding: 75px 6%;
-        }
-
-        .section-header {
-            text-align: center;
-            max-width: 680px;
-            margin: 0 auto 50px;
-        }
-
-        .section-header h2 {
-            font-size: 2.1rem;
-            color: var(--primary);
-            margin-bottom: 12px;
-        }
-
-        .section-header .bar {
-            width: 60px;
-            height: 4px;
-            background: var(--accent);
-            margin: 0 auto 14px;
-            border-radius: 2px;
-        }
-
-        .section-header p {
-            color: var(--text-muted);
-            font-size: 1.05rem;
-        }
-
-        .why-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-            gap: 24px;
-        }
-
-        .why-card {
-            background: var(--white);
-            border: 1px solid var(--card-border);
-            border-radius: 8px;
-            padding: 30px 24px;
-            text-align: center;
-            box-shadow: 0 4px 10px rgba(0,0,0,0.03);
-            transition: transform 0.2s, border-color 0.2s;
-        }
-
-        .why-card:hover {
-            transform: translateY(-4px);
-            border-color: var(--accent);
-        }
-
-        .why-icon {
-            font-size: 2.2rem;
-            margin-bottom: 14px;
-            display: inline-block;
-        }
-
-        .why-card h3 {
-            color: var(--primary);
-            font-size: 1.15rem;
-            margin-bottom: 10px;
-        }
-
-        .why-card p {
-            color: var(--text-muted);
-            font-size: 0.93rem;
-        }
-
-        .services-bg {
-            background: var(--light-bg);
-        }
-
-        .services-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-            gap: 24px;
-        }
-
-        .service-card {
-            background: var(--white);
-            padding: 28px;
-            border-radius: 8px;
-            border: 1px solid var(--card-border);
-            border-top: 4px solid var(--primary);
-            transition: border-color 0.2s;
-        }
-
-        .service-card:hover {
-            border-top-color: var(--accent);
-        }
-
-        .service-card h3 {
-            color: var(--primary);
-            margin-bottom: 10px;
-            font-size: 1.2rem;
-        }
-
-        .service-card p {
-            color: var(--text-muted);
-            font-size: 0.95rem;
-        }
-
-        .about-wrap {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-            gap: 40px;
-            align-items: center;
-        }
-
-        .about-content h2 {
-            color: var(--primary);
-            font-size: 2rem;
-            margin-bottom: 16px;
-        }
-
-        .about-content p {
-            color: var(--text-muted);
-            margin-bottom: 16px;
-        }
-
-        .badges-box {
-            background: var(--light-bg);
-            padding: 28px;
-            border-radius: 8px;
-            border-left: 4px solid var(--accent);
-            border-top: 1px solid var(--card-border);
-            border-right: 1px solid var(--card-border);
-            border-bottom: 1px solid var(--card-border);
-        }
-
-        .badges-box h3 {
-            color: var(--primary);
-            margin-bottom: 14px;
-            font-size: 1.15rem;
-        }
-
-        .badges-box ul {
-            list-style: none;
-        }
-
-        .badges-box li {
-            padding: 9px 0;
-            border-bottom: 1px solid var(--card-border);
-            font-size: 0.95rem;
-            color: var(--text-dark);
-        }
-
-        .badges-box li:last-child {
-            border-bottom: none;
-        }
-
-        .cta-banner {
-            background: var(--primary);
-            color: var(--white);
-            text-align: center;
-            padding: 70px 6%;
-        }
-
-        .cta-banner h2 {
-            font-size: 2.1rem;
-            margin-bottom: 12px;
-        }
-
-        .cta-banner p {
-            color: #e2e8f0;
-            max-width: 620px;
-            margin: 0 auto 32px;
-        }
-
-        .quote-box {
-            max-width: 740px;
-            margin: 0 auto;
-            background: var(--white);
-            padding: 34px;
-            border-radius: 8px;
-            text-align: left;
-            color: var(--text-dark);
-            box-shadow: 0 10px 25px rgba(0,0,0,0.15);
-        }
-
-        .form-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
-            gap: 16px;
-            margin-bottom: 16px;
-        }
-
-        .field label {
-            display: block;
-            font-size: 0.88rem;
-            font-weight: 600;
-            color: var(--primary);
-            margin-bottom: 5px;
-        }
-
-        .field input, .field select, .field textarea {
-            width: 100%;
-            padding: 10px 12px;
-            border: 1px solid #cbd5e1;
-            border-radius: 5px;
-            font-size: 0.95rem;
-        }
-
-        .btn-submit {
-            width: 100%;
-            background: var(--accent);
-            color: var(--primary-dark);
-            border: none;
-            padding: 14px;
-            font-size: 1rem;
-            font-weight: 700;
-            border-radius: 5px;
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', system-ui, sans-serif; }
+        body { color: var(--text-dark); line-height: 1.6; scroll-behavior: smooth; }
+        .top-bar { background: var(--primary-dark); color: var(--white); padding: 8px 6%; font-size: 0.85rem; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px; }
+        .top-bar a { color: var(--white); text-decoration: none; }
+        header { background: var(--white); padding: 12px 6%; display: flex; justify-content: space-between; align-items: center; box-shadow: 0 2px 10px rgba(0,0,0,0.06); position: sticky; top: 0; z-index: 1000; }
+        .brand img { height: 58px; width: auto; object-fit: contain; }
+        nav ul { list-style: none; display: flex; gap: 26px; align-items: center; }
+        nav a { text-decoration: none; color: var(--text-dark); font-weight: 600; font-size: 0.95rem; }
+        nav a:hover { color: var(--primary); }
+        .nav-cta { background: var(--primary); color: var(--white) !important; padding: 10px 20px; border-radius: 6px; }
+        .nav-cta:hover { background: var(--accent); color: var(--primary-dark) !important; }
+        .hero { background: linear-gradient(135deg, rgba(18, 56, 97, 0.93), rgba(27, 82, 140, 0.88)), url('https://unsplash.com') center/cover; color: var(--white); padding: 105px 6%; text-align: center; }
+        .hero-badge { display: inline-block; background: rgba(247, 183, 24, 0.18); color: var(--accent); border: 1px solid var(--accent); padding: 5px 14px; border-radius: 20px; font-size: 0.82rem; font-weight: 700; text-transform: uppercase; margin-bottom: 18px; }
+        .hero h1 { font-size: 2.75rem; font-weight: 800; margin-bottom: 18px; max-width: 820px; margin-left: auto; margin-right: auto; line-height: 1.2; }
+        .hero p { font-size: 1.12rem; max-width: 680px; margin: 0 auto 34px; color: #e2e8f0; }
+        .hero-buttons { display: flex; gap: 15px; justify-content: center; flex-wrap: wrap; }
+        .btn-gold { background: var(--accent); color: var(--primary-dark); padding: 14px 30px; text-decoration: none; font-weight: 700; border-radius: 6px; }
+        .btn-gold:hover { background: var(--accent-hover); }
+        .btn-outline { border: 2px solid var(--white); color: var(--white); padding: 12px 28px; text-decoration: none; font-weight: 600; border-radius: 6px; }
+        .btn-outline:hover { background: var(--white); color: var(--primary); }
+        section { padding: 75px 6%; }
+        .section-header { text-align: center; max-width: 680px; margin: 0 auto 50px; }
+        .section-header h2 { font-size: 2.1rem; color: var(--primary); margin-bottom: 12px; }
+        .section-header .bar { width: 60px; height: 4px; background: var(--accent); margin: 0 auto 14px; border-radius: 2px; }
+        .section-header p { color: var(--text-muted); font-size: 1.05rem; }
+        .why-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 24px; }
+        .why-card { background: var(--white); border: 1px solid var(--card-border); border-radius: 8px; padding: 30px 24px; text-align: center; box-shadow: 0 4px 10px rgba(0,0,0,0.03); }
+        .why-icon { font-size: 2.2rem; margin-bottom: 14px; display: inline-block; }
+        .why-card h3 { color: var(--primary); font-size: 1.15rem; margin-bottom: 10px; }
+        .why-card p { color: var(--text-muted); font-size: 0.93rem; }
+        .services-bg { background: var(--light-bg); }
+        .services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px; }
+        .service-card { background: var(--white); padding: 28px; border-radius: 8px; border: 1px solid var(--card-border); border-top: 4px solid var(--primary); }
+        .service-card h3 { color: var(--primary); margin-bottom: 10px; font-size: 1.2rem; }
+        .service-card p { color: var(--text-muted); font-size: 0.95rem; }
+        .about-wrap { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 40px; align-items: center; }
+        .about-content h2 { color: var(--primary); font-size: 2rem; margin-bottom: 16px; }
+        .about-content p { color: var(--text-muted); margin-bottom: 16px; }
+        .badges-box { background: var(--light-bg); padding: 28px; border-radius: 8px; border-left: 4px solid var(--accent); border-top: 1px solid var(--card-border); border-right: 1px solid var(--card-border); border-bottom: 1px solid var(--card-border); }
+        .badges-box h3 { color: var(--primary); margin-bottom: 14px; font-size: 1.15rem; }
+        .badges-box ul { list-style: none; }
+        .badges-box li { padding: 9px 0; border-bottom: 1px solid var(--card-border); font-size: 0.95rem; }
+        .badges-box li:last-child { border-bottom: none; }
+        .cta-banner { background: var(--primary); color: var(--white); text-align: center; padding: 70px 6%; }
+        .cta-banner h2 { font-size: 2.1rem; margin-bottom: 12px; }
+        .cta-banner p { color: #e2e8f0; max-width: 620px; margin: 0 auto 32px; }
+        .quote-box { max-width: 740px; margin: 0 auto; background: var(--white); padding: 34px; border-radius: 8px; text-align: left; color: var(--text-dark); box-shadow: 0 10px 25px rgba(0,0,0,0.15); }
+        .form-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 16px; margin-bottom: 16px; }
+        .field label { display: block; font-size: 0.88rem; font-weight: 600; color: var(--primary); margin-bottom: 5px; }
+        .field input, .field select, .field textarea { width: 100%; padding: 10px 12px; border: 1px solid #cbd5e1; border-radius: 5px; font-size: 0.95rem; }
+        .btn-submit { width: 100%; background: var(--accent); color: var(--primary-dark); border: none; padding: 14px; font-size: 1rem; font-weight: 700; border-radius: 5px; cursor: pointer; margin-top: 8px; }
+        .btn-submit:hover { background: var(--accent-hover); }
+        footer { background: var(--primary-dark); color: #cbd5e1; padding: 55px 6% 24px; }
+        .footer-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 32px; margin-bottom: 36px; }
+        .footer-logo { background: var(--white); padding: 8px 12px; border-radius: 6px; display: inline-block; margin-bottom: 14px; }
+        .footer-logo img { height: 48px; width: auto; display: block; }
+        .footer-col h4 { color: var(--accent); margin-bottom: 14px; font-size: 1.05rem; }
+        .footer-col p, .footer-col a { color: #cbd5e1; text-decoration: none; font-size: 0.92rem; display: block; margin-bottom: 8px; }
+        .footer-col a:hover { color: var(--accent); }
+        .copyright { text-align: center; border-top: 1px solid rgba(255,255,255,0.12); padding-top: 20px; font-size: 0.85rem; color: #94a3b8; }
+        .whatsapp-float { position: fixed; bottom: 24px; right: 24px; background: #25d366; color: #ffffff; padding: 12px 18px; border-radius: 50px; font-weight: 700; font-size: 0.95rem; text-decoration: none; box-shadow: 0 4px 14px rgba(0,0,0,0.25); z-index: 1100; display: flex; align-items: center; gap: 8px; }
+        @media (max-width: 768px) { nav ul { display: none; } .hero h1 { font-size: 2rem; } .brand img { height: 46px; } }
+    </style>
+</head>
+<body>
+    <div class="top-bar">
+        <div>📍 Nairobi, Kenya | Serving Clients Countrywide</div>
+        <div>📞 <a href="tel:+254706792898">+254 706 792 898</a> &nbsp;|&nbsp; ✉️ <a href="mailto:algumvaluers@gmail.com">algumvaluers@gmail.com</a></div>
+    </div>
+    <header>
+        <a href="#home" class="brand"><img src="logo.png.jpeg" alt="Algum Valuers Ltd Logo"></a>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#contact" class="nav-cta">Request Consultation</a></li>
+            </ul>
+        </nav>
+    </header>
+    <section id="home" class="hero">
+        <div class="hero-badge">Valuation Surveyors • Property Consultants • Managing Agents • EIA Experts</div>
+        <h1>Precision Property Valuations & Real Estate Advisory You Can Trust</h1>
+        <p>Algum Valuers Ltd delivers accurate asset valuations, property management, real estate consultancy, and Environmental Impact Assessments across Kenya.</p>
+        <div class="hero-buttons">
+            <a href="#services" class="btn-gold">Explore Our Services</a>
+            <a href="#contact" class="btn-outline">Request a Quote</a>
+        </div>
+    </section>
+    <section>
+        <div class="section-header">
+            <h2>Why Choose Algum Valuers Ltd?</h2>
+            <div class="bar"></div>
+            <p>Delivering objective, defensible property assessments and end-to-end real estate solutions.</p>
+        </div>
+        <div class="why-grid">
+            <div class="why-card"><div class="why-icon">🎯</div><h3>Defensible Valuations</h3><p>Data-backed assessments built on verified comparable sales and current market trends.</p></div>
+            <div class="why-card"><div class="why-icon">⚡</div><h3>Prompt Turnaround</h3><p>Efficient site inspections and clear report delivery for time-sensitive transactions.</p></div>
+            <div class="why-card"><div class="why-icon">🏆</div><h3>Licensed Experts</h3><p>Registered valuers, estate agents, and NEMA-licensed EIA practitioners.</p></div>
+            <div class="why-card"><div class="why-icon">📊</div><h3>Multidisciplinary Advisory</h3><p>Integrated support spanning valuation, property management, and environmental compliance.</p></div>
+        </div>
+    </section>
+    <section id="services" class="services-bg">
+        <div class="section-header">
+            <h2>Our Core Services</h2>
+            <div class="bar"></div>
+            <p>Comprehensive valuation, consultancy, management, and environmental services across Kenya.</p>
+        </div>
+        <div class="services-grid">
+            <div class="service-card"><h3>Property & Asset Valuation</h3><p>Independent market, mortgage, insurance, financial reporting (IFRS/IVS), and statutory valuations for residential, commercial, industrial, and agricultural properties.</p></div>
+            <div class="service-card"><h3>Plant, Machinery & Motor Vehicles</h3><p>Detailed valuation of industrial machinery, manufacturing lines, heavy equipment, and fleets for secured lending, insurance, and balance sheet audits.</p></div>
+            <div class="service-card"><h3>Property Management (Managing Agents)</h3><p>Professional letting, rent collection, lease administration, service charge accounting, and preventive building maintenance to maximize landlord returns.</p></div>
+            <div class="service-card"><h3>Property & Development Consultancy</h3><p>Market research, highest-and-best-use feasibility studies, rental assessments, and strategic real estate investment advisory.</p></div>
+            <div class="service-card"><h3>Environmental Impact Assessment (EIA)</h3><p>Comprehensive Environmental & Social Impact Assessments (ESIA) and annual Environmental Audits (EA) in full compliance with NEMA regulations.</p></div>
+            <div class="service-card"><h3>Statutory, Tax & Court Valuations</h3><p>Expert valuation reports for stamp duty, capital gains tax, probate and administration, compulsory acquisition compensation, and litigation support.</p></div>
+        </div>
+    </section>
+    <section id="about">
+        <div class="about-wrap">
+            <div class="about-content">
+                <h2>About Algum Valuers Ltd</h2>
+                <p><strong>Algum Valuers Ltd</strong> is a Kenyan multidisciplinary real estate firm offering Valuation Surveying, Property Consultancy, Agency & Property Management, and Environmental Impact Assessment services.</p>
+                <p>We serve commercial banks, SACCOs, corporate auditors, developers, law firms, and private property owners—combining strict ethical standards with deep local market intelligence.</p>
+            </div>
+            <div class="badges-box">
+                <h3>Professional & Regulatory Standards</h3>
+                <ul>
+                    <li>✓ Valuers Registration Board (VRB) Registered</li>
+                    <li>✓ Institution of Surveyors of Kenya (ISK) Members</li>
+                    <li>✓ Estate Agents Registration Board (EARB) Standards</li>
+                    <li>✓ NEMA Licensed EIA / EA Lead Experts</li>
+                    <li>✓ International Valuation Standards (IVS) Compliant</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+    <section id="contact" class="cta-banner">
+        <h2>Ready to Get Your Property Valued or Managed?</h2>
+        <p>Submit your details below or call us directly on <strong>+254 706 792 898</strong> for a prompt fee quote and site inspection schedule.</p>
+        <form class="quote-box" action="https://formsubmit.co" method="POST">
+            <input type="hidden" name="_subject" value="New Website Valuation Inquiry - Algum Valuers Ltd">
+            <input type="hidden" name="_captcha" value="false">
+            <div class="form-grid">
+                <div class="field"><label>Full Name / Organization *</label><input type="text" name="Name" required placeholder="e.g. Jane Doe / ABC Bank"></div>
+                <div class="field"><label>Phone Number *</label><input type="tel" name="Phone" required placeholder="+254 7XX XXX XXX"></div>
+            </div>
+            <div class="form-grid">
+                <div class="field"><label>Email Address *</label><input type="email" name="Email" required placeholder="name@example.com"></div>
+                <div class="field"><label>Service Required *</label>
+                    <select name="Service" required>
+                        <option value="">Select service...</option>
+                        <option>Mortgage / Loan Security Valuation</option>
+                        <option>Sale / Purchase / Market Valuation</option>
+                        <option>Financial Reporting / Audit Valuation</option>
+                        <option>Insurance Reinstatement Valuation</option>
+                        <option>Plant, Machinery & Vehicle Valuation</option>
+                        <option>Property Management / Letting</option>
+                        <option>Environmental Impact Assessment (EIA / EA)</option>
+                        <option>Court / Tax / Probate Valuation</option>
+                    </select>
+                </div>
+            </div>
+            <div class="form-grid">
+                <div class="field"><label>Property Location / LR No. *</label><input type="text" name="Location" required placeholder="e.g. Kilimani, Nairobi / LR No..."></div>
+                <div class="field"><label>Property / Asset Type</label>
+                    <select name="Property_Type">
+                        <option>Residential Property</option>
+                        <option>Commercial / Office / Retail</option>
+                        <option>Industrial / Warehouse</option>
+                        <option>Vacant Land / Agricultural</option>
+                        <option>Plant, Machinery & Vehicles</option>
+                        <option>Development Project (EIA)</option>
+                    </select>
+                </div>
+            </div>
+            <div class="field"><label>Additional Details</label><textarea name="Details" rows="3" placeholder="Briefly describe the property, project scope, or preferred inspection date..."></textarea></div>
+            <button type="submit" class="btn-submit">Request Free Quote & Consultation</button>
+        </form>
+    </section>
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-col">
+                <div class="footer-logo"><img src="logo.png.jpeg" alt="Algum Valuers Ltd"></div>
+                <p>Valuation Surveyors, Property Consultants, Managing Agents & EIA Experts serving clients across Kenya.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <a href="#home">Home</a><a href="#services">Our Services</a><a href="#about">About Us</a><a href="#contact">Request a Quote</a>
+            </div>
+            <div class="footer-col">
+                <h4>Core Services</h4>
+                <a href="#services">Property & Asset Valuation</a><a href="#services">Plant & Machinery Valuation</a><a href="#services">Property Management</a><a href="#services">EIA & Environmental Audits</a>
+            </div>
+            <div class="footer-col">
+                <h4>Contact Us</h4>
+                <p>📍 Nairobi, Kenya</p>
+                <a href="tel:+254706792898">📞 +254 706 792 898</a>
+                <a href="mailto:algumvaluers@gmail.com">✉️ algumvaluers@gmail.com</a>
+            </div>
+        </div>
+        <div class="copyright">© 2026 Algum Valuers Ltd. All Rights Reserved.</div>
+    </footer>
+    <a href="https://wa.me." class="whatsapp-float" target="_blank">💬 Chat on WhatsApp</a>
+</body>
+</html>
