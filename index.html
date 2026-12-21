@@ -6,88 +6,6 @@
     <meta name="color-scheme" content="light only">
     <title>Algum Valuers Ltd | Unlocking Value, Defining Worth</title>
     <style>
-        :root {
-            --blue: #1b528c;
-            --blue-dark: #11345a;
-            --gold: #c59b27;
-            --gold-dark: #a6801b;
-            --white: #ffffff;
-        }
-        * { margin: 0; padding: 0; box-sizing: border-box; }
-        html, body { font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; color: var(--blue-dark); background-color: var(--white) !important; line-height: 1.65; scroll-behavior: smooth; }
-        h1, h2, h3, h4, .btn-gold, .btn-outline, .nav-cta { font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif; }
-        .top-bar { background: var(--blue-dark); color: var(--white); padding: 9px 6%; font-size: 0.84rem; font-weight: 500; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px; border-bottom: 1px solid var(--gold); }
-        .top-bar a { color: var(--white); text-decoration: none; }
-        header { background: var(--blue-dark); padding: 14px 6%; display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid var(--gold); position: sticky; top: 0; z-index: 1000; }
-        .brand { display: flex !important; align-items: center; gap: 14px; text-decoration: none; }
-        .brand img { height: 64px; width: auto; object-fit: contain; background: transparent; padding: 0; border: none; flex-shrink: 0; }
-        .brand-text { display: flex; flex-direction: column; line-height: 1.15; }
-        .brand-title { font-family: 'Times New Roman', Times, serif; font-style: italic; font-size: 1.85rem; font-weight: 700; color: var(--white) !important; letter-spacing: 0.02em; line-height: 1.1; }
-        .brand-sub { font-family: 'Times New Roman', Times, serif; font-style: italic; font-size: 0.88rem; font-weight: 600; color: var(--gold) !important; letter-spacing: 0.04em; margin-top: 3px; }
-        nav ul { list-style: none; display: flex; gap: 28px; align-items: center; }
-        nav a { text-decoration: none; color: var(--white); font-weight: 600; font-size: 0.94rem; transition: color 0.2s; }
-        nav a:hover { color: var(--gold); }
-        .nav-cta { background: var(--gold); color: var(--blue-dark) !important; padding: 10px 20px; border-radius: 6px; font-weight: 700; transition: background 0.2s; }
-        .nav-cta:hover { background: var(--white); color: var(--blue-dark) !important; }
-        .hero { background: var(--white); padding: 80px 6% 70px; text-align: center; border-bottom: 2px solid rgba(197, 155, 39, 0.35); }
-        .slogan-pill { display: inline-flex; align-items: center; gap: 8px; background: rgba(197, 155, 39, 0.12); color: var(--blue); border: 1px solid var(--gold); padding: 6px 20px; border-radius: 50px; font-family: 'Times New Roman', Times, serif; font-style: italic; font-size: 1rem; font-weight: 700; letter-spacing: 0.03em; margin-bottom: 20px; }
-        .hero h1 { font-size: 2.85rem; font-weight: 800; color: var(--blue); max-width: 860px; margin: 0 auto 18px; line-height: 1.16; letter-spacing: -0.02em; }
-        .hero p { font-size: 1.1rem; max-width: 700px; margin: 0 auto 34px; color: var(--blue-dark); }
-        .hero-buttons { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; }
-        .btn-gold { background: var(--gold); color: var(--white); padding: 14px 32px; text-decoration: none; font-weight: 700; border-radius: 6px; font-size: 0.98rem; transition: background 0.2s; }
-        .btn-gold:hover { background: var(--gold-dark); }
-        .btn-outline { border: 2px solid var(--blue); color: var(--blue); padding: 12px 30px; text-decoration: none; font-weight: 700; border-radius: 6px; font-size: 0.98rem; transition: all 0.2s; }
-        .btn-outline:hover { background: var(--blue); color: var(--white); }
-        .motion-showcase { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 22px; margin: 50px auto 0; max-width: 1180px; }
-        .motion-frame { position: relative; height: 235px; border-radius: 10px; overflow: hidden; box-shadow: 0 10px 25px rgba(27, 82, 140, 0.14); border: 1px solid var(--gold); border-bottom: 4px solid var(--gold); background: var(--blue-dark); }
-        .motion-frame img { width: 100%; height: 100%; object-fit: cover; animation: kenBurns 15s ease-in-out infinite alternate; }
-        .motion-frame:nth-child(2) img { animation-delay: -5s; }
-        .motion-frame:nth-child(3) img { animation-delay: -10s; }
-        .motion-caption { position: absolute; bottom: 0; left: 0; right: 0; background: linear-gradient(transparent, rgba(17, 52, 90, 0.95)); color: var(--white); padding: 28px 18px 14px; font-family: 'Plus Jakarta Sans', sans-serif; font-weight: 700; font-size: 0.95rem; text-align: left; }
-        @keyframes kenBurns { 0% { transform: scale(1) translate(0, 0); } 100% { transform: scale(1.12) translate(-1.5%, -1.5%); } }
-        section { padding: 75px 6%; background: var(--white); }
-        .section-header { text-align: center; max-width: 700px; margin: 0 auto 50px; }
-        .section-header h2 { font-size: 2.15rem; font-weight: 800; color: var(--blue); margin-bottom: 12px; letter-spacing: -0.02em; }
-        .section-header .bar { width: 64px; height: 4px; background: var(--gold); margin: 0 auto 16px; border-radius: 2px; }
-        .section-header p { color: var(--blue-dark); font-size: 1.05rem; }
-        .why-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 24px; max-width: 1180px; margin: 0 auto; }
-        .why-card { background: var(--white); border: 1px solid rgba(27, 82, 140, 0.22); border-radius: 10px; padding: 32px 24px; text-align: center; transition: transform 0.25s, box-shadow 0.25s, border-color 0.25s; }
-        .why-card:hover { transform: translateY(-5px); box-shadow: 0 12px 28px rgba(27, 82, 140, 0.1); border-color: var(--gold); }
-        .why-icon { width: 62px; height: 62px; margin: 0 auto 18px; border-radius: 14px; background: rgba(27, 82, 140, 0.06); border: 1px solid var(--gold); display: flex; align-items: center; justify-content: center; }
-        .why-card h3 { color: var(--blue); font-size: 1.15rem; font-weight: 700; margin-bottom: 10px; }
-        .why-card p { color: var(--blue-dark); font-size: 0.94rem; }
-        .services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(310px, 1fr)); gap: 26px; max-width: 1180px; margin: 0 auto; }
-        .service-card { background: var(--white); padding: 32px 28px; border-radius: 10px; border: 1px solid rgba(27, 82, 140, 0.22); border-top: 4px solid var(--blue); transition: transform 0.25s, box-shadow 0.25s, border-color 0.25s; }
-        .service-card:hover { transform: translateY(-5px); box-shadow: 0 12px 28px rgba(27, 82, 140, 0.1); border-top-color: var(--gold); }
-        .service-card h3 { color: var(--blue); font-size: 1.2rem; font-weight: 700; margin-bottom: 12px; }
-        .service-card p { color: var(--blue-dark); font-size: 0.95rem; }
-        .about-wrap { display: grid; grid-template-columns: repeat(auto-fit, minmax(310px, 1fr)); gap: 45px; align-items: center; max-width: 1180px; margin: 0 auto; }
-        .about-content h2 { color: var(--blue); font-size: 2.1rem; font-weight: 800; margin-bottom: 16px; letter-spacing: -0.02em; }
-        .about-content p { color: var(--blue-dark); margin-bottom: 16px; font-size: 1.02rem; }
-        .badges-box { background: var(--white); padding: 32px; border-radius: 10px; border: 1px solid rgba(27, 82, 140, 0.25); border-left: 5px solid var(--gold); box-shadow: 0 8px 24px rgba(27, 82, 140, 0.06); }
-        .badges-box h3 { color: var(--blue); margin-bottom: 16px; font-size: 1.18rem; font-weight: 700; }
-        .badges-box ul { list-style: none; }
-        .badges-box li { padding: 10px 0; border-bottom: 1px solid rgba(197, 155, 39, 0.3); font-size: 0.95rem; font-weight: 500; color: var(--blue-dark); }
-        .badges-box li:last-child { border-bottom: none; }
-        .cta-banner { background: var(--white); text-align: center; padding: 75px 6%; border-top: 2px solid rgba(197, 155, 39, 0.35); }
-        .cta-banner h2 { font-size: 2.15rem; font-weight: 800; color: var(--blue); margin-bottom: 12px; }
-        .cta-banner p { color: var(--blue-dark); max-width: 640px; margin: 0 auto 36px; font-size: 1.05rem; }
-        .quote-box { max-width: 760px; margin: 0 auto; background: var(--white); padding: 36px; border-radius: 12px; text-align: left; border: 1px solid rgba(27, 82, 140, 0.25); border-top: 4px solid var(--gold); box-shadow: 0 12px 32px rgba(27, 82, 140, 0.08); }
-        .form-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 18px; margin-bottom: 18px; }
-        .field label { display: block; font-size: 0.88rem; font-weight: 600; color: var(--blue); margin-bottom: 6px; }
-        .field input, .field select, .field textarea { width: 100%; padding: 11px 14px; border: 1px solid rgba(27, 82, 140, 0.35); border-radius: 6px; font-family: 'Inter', sans-serif; font-size: 0.95rem; background: var(--white); color: var(--blue-dark); }
-        .field input:focus, .field select:focus, .field textarea:focus { outline: none; border-color: var(--gold); }
-        .btn-submit { width: 100%; background: var(--blue); color: var(--white); border: 2px solid var(--gold); padding: 15px; font-size: 1.02rem; font-weight: 700; border-radius: 6px; cursor: pointer; margin-top: 10px; transition: background 0.2s; }
-        .btn-submit:hover { background: var(--gold); color: var(--blue-dark); }
-        footer { background: var(--blue-dark); color: var(--white); padding: 60px 6% 26px; border-top: 3px solid var(--gold); }
-        <!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="color-scheme" content="light only">
-    <title>Algum Valuers Ltd | Unlocking Value, Defining Worth</title>
-    <style>
         :root { --blue: #1b528c; --blue-dark: #11345a; --gold: #c59b27; --gold-dark: #a6801b; --white: #ffffff; }
         * { margin: 0; padding: 0; box-sizing: border-box; }
         html, body { font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; color: var(--blue-dark); background-color: var(--white) !important; line-height: 1.65; scroll-behavior: smooth; }
@@ -105,7 +23,7 @@
         nav a:hover { color: var(--gold); }
         .nav-cta { background: var(--gold); color: var(--blue-dark) !important; padding: 10px 20px; border-radius: 6px; font-weight: 700; transition: background 0.2s; }
         .nav-cta:hover { background: var(--white); color: var(--blue-dark) !important; }
-        .hero { background: var(--white); padding: 80px 6% 70px; text-align: center; border-bottom: 2px solid rgba(197, 155, 39, 0.35); }
+                .hero { background: var(--white); padding: 80px 6% 70px; text-align: center; border-bottom: 2px solid rgba(197, 155, 39, 0.35); }
         .slogan-pill { display: inline-flex; align-items: center; gap: 8px; background: rgba(197, 155, 39, 0.12); color: var(--blue); border: 1px solid var(--gold); padding: 6px 20px; border-radius: 50px; font-family: 'Times New Roman', Times, serif; font-style: italic; font-size: 1rem; font-weight: 700; letter-spacing: 0.03em; margin-bottom: 20px; }
         .hero h1 { font-size: 2.85rem; font-weight: 800; color: var(--blue); max-width: 860px; margin: 0 auto 18px; line-height: 1.16; letter-spacing: -0.02em; }
         .hero p { font-size: 1.1rem; max-width: 700px; margin: 0 auto 34px; color: var(--blue-dark); }
@@ -126,37 +44,116 @@
         .section-header h2 { font-size: 2.15rem; font-weight: 800; color: var(--blue); margin-bottom: 12px; letter-spacing: -0.02em; }
         .section-header .bar { width: 64px; height: 4px; background: var(--gold); margin: 0 auto 16px; border-radius: 2px; }
         .section-header p { color: var(--blue-dark); font-size: 1.05rem; }
-        .why-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 24px; max-width: 1180px; margin: 0 auto; }
+        .why-grid, .services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 24px; max-width: 1180px; margin: 0 auto; }
         .why-card { background: var(--white); border: 1px solid rgba(27, 82, 140, 0.22); border-radius: 10px; padding: 32px 24px; text-align: center; transition: transform 0.25s, box-shadow 0.25s, border-color 0.25s; }
-        .why-card:hover { transform: translateY(-5px); box-shadow: 0 12px 28px rgba(27, 82, 140, 0.1); border-color: var(--gold); }
+        .why-card:hover, .service-card:hover { transform: translateY(-5px); box-shadow: 0 12px 28px rgba(27, 82, 140, 0.1); border-color: var(--gold); }
         .why-icon { width: 62px; height: 62px; margin: 0 auto 18px; border-radius: 14px; background: rgba(27, 82, 140, 0.06); border: 1px solid var(--gold); display: flex; align-items: center; justify-content: center; }
-        .why-card h3 { color: var(--blue); font-size: 1.15rem; font-weight: 700; margin-bottom: 10px; }
-        .why-card p { color: var(--blue-dark); font-size: 0.94rem; }
-        .services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(310px, 1fr)); gap: 26px; max-width: 1180px; margin: 0 auto; }
+        .why-card h3, .service-card h3 { color: var(--blue); font-size: 1.18rem; font-weight: 700; margin-bottom: 10px; }
+        .why-card p, .service-card p { color: var(--blue-dark); font-size: 0.94rem; }
         .service-card { background: var(--white); padding: 32px 28px; border-radius: 10px; border: 1px solid rgba(27, 82, 140, 0.22); border-top: 4px solid var(--blue); transition: transform 0.25s, box-shadow 0.25s, border-color 0.25s; }
-        .service-card:hover { transform: translateY(-5px); box-shadow: 0 12px 28px rgba(27, 82, 140, 0.1); border-top-color: var(--gold); }
-        .service-card h3 { color: var(--blue); font-size: 1.2rem; font-weight: 700; margin-bottom: 12px; }
-        .service-card p { color: var(--blue-dark); font-size: 0.95rem; }
         .about-wrap { display: grid; grid-template-columns: repeat(auto-fit, minmax(310px, 1fr)); gap: 45px; align-items: center; max-width: 1180px; margin: 0 auto; }
-        .about-content h2 { color: var(--blue); font-size: 2.1rem; font-weight: 800; margin-bottom: 16px; letter-spacing: -0.02em; }
+        .about-content h2 { color: var(--blue); font-size: 2.1rem; font-weight: 800; margin-bottom: 16px; }
         .about-content p { color: var(--blue-dark); margin-bottom: 16px; font-size: 1.02rem; }
-        .badges-box { background: var(--white); padding: 32px; border-radius: 10px; border: 1px solid rgba(27, 82, 140, 0.25); border-left: 5px solid var(--gold); box-shadow: 0 8px 24px rgba(27, 82, 140, 0.06); }
-        .badges-box h3 { color: var(--blue); margin-bottom: 16px; font-size: 1.18rem; font-weight: 700; }
+        .badges-box { background: var(--white); padding: 32px; border-radius: 10px; border: 1px solid rgba(27, 82, 140, 0.25); border-left: 5px solid var(--gold); }
+        .badges-box h3 { color: var(--blue); margin-bottom: 16px; font-size: 1.18rem; }
         .badges-box ul { list-style: none; }
-        .badges-box li { padding: 10px 0; border-bottom: 1px solid rgba(197, 155, 39, 0.3); font-size: 0.95rem; font-weight: 500; color: var(--blue-dark); }
+        .badges-box li { padding: 10px 0; border-bottom: 1px solid rgba(197, 155, 39, 0.3); font-size: 0.95rem; font-weight: 500; }
         .badges-box li:last-child { border-bottom: none; }
         .cta-banner { background: var(--white); text-align: center; padding: 75px 6%; border-top: 2px solid rgba(197, 155, 39, 0.35); }
         .cta-banner h2 { font-size: 2.15rem; font-weight: 800; color: var(--blue); margin-bottom: 12px; }
         .cta-banner p { color: var(--blue-dark); max-width: 640px; margin: 0 auto 36px; font-size: 1.05rem; }
-        .quote-box { max-width: 760px; margin: 0 auto; background: var(--white); padding: 36px; border-radius: 12px; text-align: left; border: 1px solid rgba(27, 82, 140, 0.25); border-top: 4px solid var(--gold); box-shadow: 0 12px 32px rgba(27, 82, 140, 0.08); }
+        .quote-box { max-width: 760px; margin: 0 auto; background: var(--white); padding: 36px; border-radius: 12px; text-align: left; border: 1px solid rgba(27, 82, 140, 0.25); border-top: 4px solid var(--gold); }
         .form-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 18px; margin-bottom: 18px; }
         .field label { display: block; font-size: 0.88rem; font-weight: 600; color: var(--blue); margin-bottom: 6px; }
-        .field input, .field select, .field textarea { width: 100%; padding: 11px 14px; border: 1px solid rgba(27, 82, 140, 0.35); border-radius: 6px; font-family: 'Inter', sans-serif; font-size: 0.95rem; background: var(--white); color: var(--blue-dark); }
-        .field input:focus, .field select:focus, .field textarea:focus { outline: none; border-color: var(--gold); }
-        .btn-submit { width: 100%; background: var(--blue); color: var(--white); border: 2px solid var(--gold); padding: 15px; font-size: 1.02rem; font-weight: 700; border-radius: 6px; cursor: pointer; margin-top: 10px; transition: background 0.2s; }
+        .field input, .field select, .field textarea { width: 100%; padding: 11px 14px; border: 1px solid rgba(27, 82, 140, 0.35); border-radius: 6px; font-size: 0.95rem; background: var(--white); color: var(--blue-dark); }
+        .btn-submit { width: 100%; background: var(--blue); color: var(--white); border: 2px solid var(--gold); padding: 15px; font-size: 1.02rem; font-weight: 700; border-radius: 6px; cursor: pointer; margin-top: 10px; }
         .btn-submit:hover { background: var(--gold); color: var(--blue-dark); }
         footer { background: var(--blue-dark); color: var(--white); padding: 60px 6% 26px; border-top: 3px solid var(--gold); }
         .footer-grid { display: grid; grid-template-columns: 1.3fr 1fr 1fr 1fr; gap: 36px; margin-bottom: 40px; max-width: 1180px; margin-left: auto; margin-right: auto; }
+        .footer-logo { background: transparent; padding: 0; display: inline-flex; align-items: center; margin-bottom: 16px; }
+        .footer-slogan { color: var(--gold) !important; font-family: 'Times New Roman', Times, serif; font-style: italic; font-weight: 700; font-size: 1.05rem !important; margin-bottom: 8px !important; }
+        .footer-col h4 { color: var(--gold); margin-bottom: 16px; font-size: 1.08rem; }
+        .footer-col p, .footer-col > a { color: var(--white); text-decoration: none; font-size: 0.93rem; display: block; margin-bottom: 9px; }
+        .footer-col > a:hover { color: var(--gold); }
+        .copyright { text-align: center; border-top: 1px solid rgba(197, 155, 39, 0.35); padding-top: 22px; font-size: 0.86rem; color: var(--gold); }
+        .whatsapp-float { position: fixed; bottom: 22px; right: 22px; background: var(--blue); color: var(--white); border: 2px solid var(--gold); padding: 12px 18px; border-radius: 50px; font-weight: 700; font-size: 0.92rem; text-decoration: none; z-index: 1100; display: flex; align-items: center; gap: 8px; }
+        @media (max-width: 860px) { nav ul { display: none; } .hero h1 { font-size: 2.1rem; } .brand img { height: 52px; } .brand-title { font-size: 1.55rem; } .brand-sub { font-size: 0.78rem; } .footer-grid { grid-template-columns: 1fr; } }
+    </style>
+</head>
+    <body>
+    <div class="top-bar">
+        <div>📍 Nairobi, Kenya &nbsp;|&nbsp; <em>Unlocking Value, Defining Worth</em></div>
+        <div>📞 <a href="tel:+254706792898">+254 706 792 898</a> &nbsp;|&nbsp; ✉️ <a href="mailto:algumvaluers@gmail.com">algumvaluers@gmail.com</a></div>
+    </div>
+    <header>
+        <a href="#home" class="brand">
+            <img src="logo.png" alt="Algum Valuers Logo">
+            <div class="brand-text">
+                <span class="brand-title">Algum Valuers</span>
+                <span class="brand-sub">Unlocking Value, Defining Worth</span>
+            </div>
+        </a>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#contact" class="nav-cta">Request Consultation</a></li>
+            </ul>
+        </nav>
+    </header>
+    <section id="home" class="hero">
+        <div class="slogan-pill">✦ Unlocking Value, Defining Worth ✦</div>
+        <h1>Authoritative Property Valuations & Real Estate Advisory</h1>
+        <p>Algum Valuers Ltd provides bank-grade asset valuations, strategic property consultancy, managing agency services, and NEMA-compliant Environmental Impact Assessments across Kenya.</p>
+        <div class="hero-buttons">
+            <a href="#services" class="btn-gold">Explore Our Services</a>
+            <a href="#contact" class="btn-outline">Request a Valuation Quote</a>
+        </div>
+        <div class="motion-showcase">
+            <div class="motion-frame">
+                <img id="re-img-1" alt="Residential Estates & Apartments">
+                <div class="motion-caption">Residential Estates & Apartments</div>
+            </div>
+            <div class="motion-frame">
+                <img id="re-img-2" alt="Commercial Towers & Retail Developments">
+                <div class="motion-caption">Commercial Towers & Retail Developments</div>
+            </div>
+            <div class="motion-frame">
+                <img id="re-img-3" alt="Land, Industrial & Portfolio Advisory">
+                <div class="motion-caption">Land, Industrial & Portfolio Advisory</div>
+            </div>
+        </div>
+    </section>
+    <section>
+        <div class="section-header">
+            <h2>Why Partner With Algum Valuers Ltd?</h2>
+            <div class="bar"></div>
+            <p>Unlocking value and defining worth through rigorous market intelligence, statutory precision, and transparent reporting.</p>
+        </div>
+        <div class="why-grid">
+            <div class="why-card">
+                <div class="why-icon"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#1b528c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><path d="M5 21V7l8-4v18"/><path d="M19 21V11l-6-4"/><path d="M9 9v.01"/><path d="M9 12v.01"/><path d="M9 15v.01"/><path d="M9 18v.01" stroke="#c59b27" stroke-width="2.5"/></svg></div>
+                <h3>Defensible Valuations</h3>
+                <p>Evidence-led valuation opinions anchored on verified comparable transactions and current market yields.</p>
+            </div>
+            <div class="why-card">
+                <div class="why-icon"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#1b528c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><polyline points="12 7 12 12 15 14" stroke="#c59b27" stroke-width="2.5"/></svg></div>
+                <h3>Prompt Turnaround</h3>
+                <p>Streamlined field inspections and disciplined reporting timelines built for urgent lending and corporate deadlines.</p>
+            </div>
+            <div class="why-card">
+                <div class="why-icon"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#1b528c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10" stroke="#c59b27" stroke-width="2.5"/></svg></div>
+                <h3>Statutory Compliance</h3>
+                <p>Executed by VRB-registered valuers, EARB-compliant agents, and NEMA-licensed EIA lead experts.</p>
+            </div>
+            <div class="why-card">
+                <div class="why-icon"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#1b528c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4" stroke="#c59b27" stroke-width="2.5"/><line x1="6" y1="20" x2="6" y2="14"/><line x1="2" y1="20" x2="22" y2="20"/></svg></div>
+                <h3>Multidisciplinary Scope</h3>
+                <p>Integrated expertise spanning asset valuation, property management, development feasibility, and environmental audits.</p>
+            </div>
+        </div>
+    </section>
             <section id="services">
         <div class="section-header">
             <h2>Our Core Services</h2>
@@ -164,30 +161,12 @@
             <p>Tailored real estate, asset valuation, and environmental advisory for financial institutions, corporates, developers, and private owners.</p>
         </div>
         <div class="services-grid">
-            <div class="service-card">
-                <h3>Property & Mortgage Valuation</h3>
-                <p>Bank-grade valuation reports for residential, commercial, industrial, and agricultural properties supporting secured lending, balance sheet audits (IFRS/IVS), and acquisitions.</p>
-            </div>
-            <div class="service-card">
-                <h3>Plant, Machinery & Fleet Valuation</h3>
-                <p>Granular technical valuation of manufacturing lines, industrial plant, heavy earthmoving equipment, and commercial motor fleets for financing, insurance, and asset registers.</p>
-            </div>
-            <div class="service-card">
-                <h3>Property Management (Managing Agents)</h3>
-                <p>End-to-end commercial and residential portfolio management covering tenant placement, lease administration, rent collection, service charge accounting, and preventive maintenance.</p>
-            </div>
-            <div class="service-card">
-                <h3>Real Estate & Development Consultancy</h3>
-                <p>Highest-and-best-use feasibility studies, market research, rental reviews, and strategic investment advisory designed to optimize capital performance.</p>
-            </div>
-            <div class="service-card">
-                <h3>Environmental Impact Assessment (EIA / EA)</h3>
-                <p>Comprehensive Environmental & Social Impact Assessments (ESIA) and statutory annual Environmental Audits (EA) prepared in strict adherence to NEMA regulations.</p>
-            </div>
-            <div class="service-card">
-                <h3>Insurance, Tax & Statutory Valuations</h3>
-                <p>Accurate reinstatement cost assessments for insurance underwriting, alongside expert reports for stamp duty, capital gains tax, probate, compensation, and litigation.</p>
-            </div>
+            <div class="service-card"><h3>Property & Mortgage Valuation</h3><p>Bank-grade valuation reports for residential, commercial, industrial, and agricultural properties supporting secured lending, balance sheet audits (IFRS/IVS), and acquisitions.</p></div>
+            <div class="service-card"><h3>Plant, Machinery & Fleet Valuation</h3><p>Granular technical valuation of manufacturing lines, industrial plant, heavy earthmoving equipment, and commercial motor fleets for financing, insurance, and asset registers.</p></div>
+            <div class="service-card"><h3>Property Management (Managing Agents)</h3><p>End-to-end commercial and residential portfolio management covering tenant placement, lease administration, rent collection, service charge accounting, and preventive maintenance.</p></div>
+            <div class="service-card"><h3>Real Estate & Development Consultancy</h3><p>Highest-and-best-use feasibility studies, market research, rental reviews, and strategic investment advisory designed to optimize capital performance.</p></div>
+            <div class="service-card"><h3>Environmental Impact Assessment (EIA / EA)</h3><p>Comprehensive Environmental & Social Impact Assessments (ESIA) and statutory annual Environmental Audits (EA) prepared in strict adherence to NEMA regulations.</p></div>
+            <div class="service-card"><h3>Insurance, Tax & Statutory Valuations</h3><p>Accurate reinstatement cost assessments for insurance underwriting, alongside expert reports for stamp duty, capital gains tax, probate, compensation, and litigation.</p></div>
         </div>
     </section>
     <section id="about">
@@ -212,7 +191,7 @@
     <section id="contact" class="cta-banner">
         <h2>Commission a Valuation or Consultation</h2>
         <p>Submit your instruction details below or contact our desk directly on <strong>+254 706 792 898</strong> for a prompt fee quotation and inspection schedule.</p>
-        <form class="quote-box" action="https://formsubmit.co" method="POST">
+        <form class="quote-box" id="quoteForm" method="POST">
             <input type="hidden" name="_subject" value="New Valuation Inquiry - Algum Valuers Ltd">
             <input type="hidden" name="_captcha" value="false">
             <div class="form-grid">
@@ -221,32 +200,11 @@
             </div>
             <div class="form-grid">
                 <div class="field"><label>Email Address *</label><input type="email" name="Email" required placeholder="name@company.co.ke"></div>
-                <div class="field"><label>Service Required *</label>
-                    <select name="Service" required>
-                        <option value="">Select service...</option>
-                        <option>Mortgage / Loan Security Valuation</option>
-                        <option>Sale / Purchase / Market Valuation</option>
-                        <option>Financial Reporting / Audit Valuation (IFRS)</option>
-                        <option>Insurance Reinstatement Valuation</option>
-                        <option>Plant, Machinery & Fleet Valuation</option>
-                        <option>Property Management / Managing Agency</option>
-                        <option>Environmental Impact Assessment (EIA / EA)</option>
-                        <option>Statutory / Tax / Probate / Court Valuation</option>
-                    </select>
-                </div>
+                <div class="field"><label>Service Required *</label><select name="Service" required><option value="">Select service...</option><option>Mortgage / Loan Security Valuation</option><option>Sale / Purchase / Market Valuation</option><option>Financial Reporting / Audit Valuation (IFRS)</option><option>Insurance Reinstatement Valuation</option><option>Plant, Machinery & Fleet Valuation</option><option>Property Management / Managing Agency</option><option>Environmental Impact Assessment (EIA / EA)</option><option>Statutory / Tax / Probate / Court Valuation</option></select></div>
             </div>
             <div class="form-grid">
                 <div class="field"><label>Property Location / LR Number *</label><input type="text" name="Location" required placeholder="e.g. Kilimani, Nairobi / LR No..."></div>
-                <div class="field"><label>Asset / Property Category</label>
-                    <select name="Property_Type">
-                        <option>Residential Property</option>
-                        <option>Commercial / Office / Retail</option>
-                        <option>Industrial / Warehouse</option>
-                        <option>Vacant Land / Agricultural</option>
-                        <option>Plant, Machinery & Motor Vehicles</option>
-                        <option>Development Project (EIA / EA)</option>
-                    </select>
-                </div>
+                <div class="field"><label>Asset / Property Category</label><select name="Property_Type"><option>Residential Property</option><option>Commercial / Office / Retail</option><option>Industrial / Warehouse</option><option>Vacant Land / Agricultural</option><option>Plant, Machinery & Motor Vehicles</option><option>Development Project (EIA / EA)</option></select></div>
             </div>
             <div class="field"><label>Instruction Scope & Timeline</label><textarea name="Details" rows="3" placeholder="Briefly describe the property, valuation purpose, or preferred inspection date..."></textarea></div>
             <button type="submit" class="btn-submit">Request Fee Quotation & Consultation</button>
@@ -255,15 +213,7 @@
     <footer>
         <div class="footer-grid">
             <div class="footer-col">
-                <div class="footer-logo">
-                    <a href="#home" class="brand">
-                        <img src="logo.png" alt="Algum Valuers Logo">
-                        <div class="brand-text">
-                            <span class="brand-title">Algum Valuers</span>
-                            <span class="brand-sub">Unlocking Value, Defining Worth</span>
-                        </div>
-                    </a>
-                </div>
+                <div class="footer-logo"><a href="#home" class="brand"><img src="logo.png" alt="Algum Valuers Logo"><div class="brand-text"><span class="brand-title">Algum Valuers</span><span class="brand-sub">Unlocking Value, Defining Worth</span></div></a></div>
                 <p class="footer-slogan">Unlocking Value, Defining Worth.</p>
                 <p>Valuation Surveyors, Property Consultants, Managing Agents & EIA Experts serving clients across Kenya.</p>
             </div>
@@ -271,10 +221,11 @@
             <div class="footer-col"><h4>Practice Areas</h4><a href="#services">Property & Mortgage Valuation</a><a href="#services">Plant & Machinery Valuation</a><a href="#services">Property Management</a><a href="#services">EIA & Environmental Audits</a></div>
             <div class="footer-col"><h4>Contact Desk</h4><p>📍 Nairobi, Kenya</p><a href="tel:+254706792898">📞 +254 706 792 898</a><a href="mailto:algumvaluers@gmail.com">✉️ algumvaluers@gmail.com</a></div>
         </div>
-        <div class="copyright">© 2026 Algum Valuers Ltd. All Rights Reserved. | Unlocking Value, Defining Worth</div>
+        <div class="copyright">© 2026 Algum Valuers Ltd. All Rights Reserved. | <em>Unlocking Value, Defining Worth</em></div>
     </footer>
     <a href="#" onclick="window.open('https://' + 'wa.me/254706792898', '_blank'); return false;" class="whatsapp-float">💬 Chat on WhatsApp</a>
     <script>
+        document.getElementById('quoteForm').action = 'https://' + 'formsubmit.co/' + 'algumvaluers@gmail.com';
         var f = document.createElement('link');
         f.rel = 'stylesheet';
         f.href = 'https://' + ['fonts', 'googleapis', 'com'].join('.') + '/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@700;800&display=swap';
@@ -288,5 +239,6 @@
     </script>
 </body>
 </html>
+
 
 
