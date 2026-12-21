@@ -96,6 +96,13 @@
         .whatsapp-float { position: fixed; bottom: 24px; right: 24px; background: #25d366; color: #ffffff; padding: 13px 20px; border-radius: 50px; font-family: 'Plus Jakarta Sans', sans-serif; font-weight: 700; font-size: 0.95rem; text-decoration: none; box-shadow: 0 6px 18px rgba(0,0,0,0.22); z-index: 1100; display: flex; align-items: center; gap: 8px; transition: transform 0.2s; }
         .whatsapp-float:hover { transform: scale(1.05); }
         @media (max-width: 768px) { nav ul { display: none; } .hero h1 { font-size: 2.15rem; } .brand img { height: 56px; } .brand-title { font-size: 1.3rem; } }
+        @media (prefers-color-scheme: dark) {
+            header { background: var(--primary-dark); border-bottom: 1px solid rgba(255,255,255,0.12); }
+            header .brand img { background: #ffffff; padding: 5px; border-radius: 8px; mix-blend-mode: normal; }
+            header .brand-title { color: #ffffff; }
+            header nav a { color: #ffffff; }
+            header .nav-cta { background: var(--accent); color: var(--primary-dark) !important; }
+        }
     </style>
 </head>
         <body>
