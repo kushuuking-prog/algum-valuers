@@ -12,12 +12,10 @@
         h1, h2, h3, h4, .btn-gold, .btn-outline, .nav-cta { font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif; }
         .top-bar { background: var(--blue-dark); color: var(--white); padding: 9px 6%; font-size: 0.84rem; font-weight: 500; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px; border-bottom: 1px solid var(--gold); }
         .top-bar a { color: var(--white); text-decoration: none; }
-                header { background: #ffffff; padding: 14px 6%; display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid var(--gold); position: sticky; top: 0; z-index: 1000; box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06); }
-        .brand { display: flex !important; align-items: center; gap: 16px; text-decoration: none; }
-        .brand img { height: 92px; width: auto; object-fit: contain; background: transparent; padding: 0; border: none; flex-shrink: 0; }
-        .brand-text { display: flex; flex-direction: column; line-height: 1.15; }
-        .brand-title { font-family: 'Times New Roman', Times, serif; font-style: italic; font-size: 1.95rem; font-weight: 700; color: var(--blue-dark) !important; letter-spacing: 0.02em; line-height: 1.1; }
-        .brand-sub { font-family: 'Times New Roman', Times, serif; font-style: italic; font-size: 0.92rem; font-weight: 600; color: #b48528 !important; letter-spacing: 0.04em; margin-top: 3px; }
+                     header { background: #ffffff; padding: 10px 6%; display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid var(--gold); position: sticky; top: 0; z-index: 1000; box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06); }
+        .brand img { height: 120px; width: auto; object-fit: contain; background: transparent; padding: 0; border: none; flex-shrink: 0; }
+        .brand-title { font-family: 'Times New Roman', Times, serif; font-style: italic; font-size: 2.15rem; font-weight: 700; color: var(--blue-dark) !important; letter-spacing: 0.02em; line-height: 1.1; }
+        .brand-sub { font-family: 'Times New Roman', Times, serif; font-style: italic; font-size: 0.98rem; font-weight: 600; color: #b48528 !important; letter-spacing: 0.04em; margin-top: 4px; }
         nav ul { list-style: none; display: flex; gap: 28px; align-items: center; }
         nav ul li a:not(.btn-cta):not(.btn) { color: var(--blue-dark) !important; font-weight: 600; }
         nav ul li a:not(.btn-cta):not(.btn):hover { color: var(--gold) !important; }
@@ -71,18 +69,18 @@
         .btn-submit { width: 100%; background: var(--blue); color: var(--white); border: 2px solid var(--gold); padding: 15px; font-size: 1.02rem; font-weight: 700; border-radius: 6px; cursor: pointer; margin-top: 10px; }
         .btn-submit:hover { background: var(--gold); color: var(--blue-dark); }
         footer { background: var(--blue-dark); color: var(--white); padding: 60px 6% 26px; border-top: 3px solid var(--gold); }
-        .footer-grid { display: grid; grid-template-columns: 1.3fr 1fr 1fr 1fr; gap: 36px; margin-bottom: 40px; max-width: 1180px; margin-left: auto; margin-right: auto; }
+              .footer-grid { display: grid; grid-template-columns: 1.5fr 1fr 1fr 1fr; gap: 36px; margin-bottom: 40px; max-width: 1180px; margin-left: auto; margin-right: auto; }
         .footer-logo { background: transparent; padding: 0; display: inline-flex; align-items: center; margin-bottom: 16px; }
-        .footer-logo .brand img { height: 88px; width: auto; object-fit: contain; flex-shrink: 0; filter: drop-shadow(0 0 2px rgba(255, 255, 255, 0.45)); }
-        .footer-logo .brand-title { font-size: 1.75rem; color: var(--white) !important; }
-        .footer-logo .brand-sub { font-size: 0.86rem; color: var(--gold) !important; white-space: nowrap; }
+        .footer-logo .brand img { height: 110px; width: auto; object-fit: contain; flex-shrink: 0; filter: drop-shadow(0 0 2px rgba(255, 255, 255, 0.45)); }
+        .footer-logo .brand-title { font-size: 1.85rem; color: var(--white) !important; }
+        .footer-logo .brand-sub { font-size: 0.88rem; color: var(--gold) !important; white-space: nowrap; }
         .footer-slogan { color: var(--gold) !important; font-family: 'Times New Roman', Times, serif; font-style: italic; font-weight: 700; font-size: 1.05rem !important; margin-bottom: 8px !important; }
         .footer-col h4 { color: var(--gold); margin-bottom: 16px; font-size: 1.08rem; }
         .footer-col p, .footer-col > a { color: var(--white); text-decoration: none; font-size: 0.93rem; display: block; margin-bottom: 9px; }
         .footer-col > a:hover { color: var(--gold); }
         .copyright { text-align: center; border-top: 1px solid rgba(197, 155, 39, 0.35); padding-top: 22px; font-size: 0.86rem; color: var(--gold); }
         .whatsapp-float { position: fixed; bottom: 22px; right: 22px; background: var(--blue); color: var(--white); border: 2px solid var(--gold); padding: 12px 18px; border-radius: 50px; font-weight: 700; font-size: 0.92rem; text-decoration: none; z-index: 1100; display: flex; align-items: center; gap: 8px; }
-        @media (max-width: 860px) { nav ul { display: none; } .hero h1 { font-size: 2.1rem; } .brand img { height: 64px; } .brand-title { font-size: 1.55rem; } .brand-sub { font-size: 0.78rem; } .footer-grid { grid-template-columns: 1fr; } }
+        @media (max-width: 860px) { nav ul { display: none; } .hero h1 { font-size: 2.1rem; } .brand img, .footer-logo .brand img { height: 76px; } .brand-title, .footer-logo .brand-title { font-size: 1.55rem; } .brand-sub, .footer-logo .brand-sub { font-size: 0.78rem; } .footer-grid { grid-template-columns: 1fr; } }
     </style>
 </head>
     <body>
