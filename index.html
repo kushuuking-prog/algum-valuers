@@ -12,13 +12,15 @@
         h1, h2, h3, h4, .btn-gold, .btn-outline, .nav-cta { font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif; }
         .top-bar { background: var(--blue-dark); color: var(--white); padding: 9px 6%; font-size: 0.84rem; font-weight: 500; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px; border-bottom: 1px solid var(--gold); }
         .top-bar a { color: var(--white); text-decoration: none; }
-        header { background: var(--blue-dark); padding: 14px 6%; display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid var(--gold); position: sticky; top: 0; z-index: 1000; }
-        .brand { display: flex !important; align-items: center; gap: 14px; text-decoration: none; }
-        .brand img { height: 64px; width: auto; object-fit: contain; background: transparent; padding: 0; border: none; flex-shrink: 0; }
+                header { background: #ffffff; padding: 14px 6%; display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid var(--gold); position: sticky; top: 0; z-index: 1000; box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06); }
+        .brand { display: flex !important; align-items: center; gap: 16px; text-decoration: none; }
+        .brand img { height: 76px; width: auto; object-fit: contain; background: transparent; padding: 0; border: none; flex-shrink: 0; }
         .brand-text { display: flex; flex-direction: column; line-height: 1.15; }
-        .brand-title { font-family: 'Times New Roman', Times, serif; font-style: italic; font-size: 1.85rem; font-weight: 700; color: var(--white) !important; letter-spacing: 0.02em; line-height: 1.1; }
-        .brand-sub { font-family: 'Times New Roman', Times, serif; font-style: italic; font-size: 0.88rem; font-weight: 600; color: var(--gold) !important; letter-spacing: 0.04em; margin-top: 3px; }
+        .brand-title { font-family: 'Times New Roman', Times, serif; font-style: italic; font-size: 1.95rem; font-weight: 700; color: var(--blue-dark) !important; letter-spacing: 0.02em; line-height: 1.1; }
+        .brand-sub { font-family: 'Times New Roman', Times, serif; font-style: italic; font-size: 0.92rem; font-weight: 600; color: #b48528 !important; letter-spacing: 0.04em; margin-top: 3px; }
         nav ul { list-style: none; display: flex; gap: 28px; align-items: center; }
+        nav ul li a:not(.btn-cta):not(.btn) { color: var(--blue-dark) !important; font-weight: 600; }
+        nav ul li a:not(.btn-cta):not(.btn):hover { color: var(--gold) !important; }
         nav a { text-decoration: none; color: var(--white); font-weight: 600; font-size: 0.94rem; transition: color 0.2s; }
         nav a:hover { color: var(--gold); }
         .nav-cta { background: var(--gold); color: var(--blue-dark) !important; padding: 10px 20px; border-radius: 6px; font-weight: 700; transition: background 0.2s; }
