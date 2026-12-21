@@ -91,6 +91,14 @@
         .service-card:hover, .why-card:hover { transform: translateY(-6px); box-shadow: 0 12px 24px rgba(27, 82, 140, 0.1); }
     </style>
 </head>
+    <script>
+        var host = ['images', 'unsplash', 'com'].join('.');
+        var path = '/photo-';
+        var query = '?auto=format&fit=crop&w=900&q=80';
+        document.getElementById('re-img-1').src = 'https://' + host + path + '1600596542815-ffad4c1539a9' + query;
+        document.getElementById('re-img-2').src = 'https://' + host + path + '1486406146926-c627a92ad1ab' + query;
+        document.getElementById('re-img-3').src = 'https://' + host + path + '1560518883-ce09059eeffa' + query;
+    </script>
 <body>
     <div class="top-bar">
         <div>📍 Nairobi, Kenya | Serving Clients Countrywide</div>
@@ -116,16 +124,16 @@
             <a href="#contact" class="btn-outline">Request a Quote</a>
         </div><div class="motion-showcase">
             <div class="motion-frame">
-                <img src="https://unsplash.com" alt="Residential & Commercial Property Valuation">
-                <div class="motion-caption">Residential & Commercial Valuations</div>
+                <img id="re-img-1" alt="Residential Homes & Apartments">
+                <div class="motion-caption">Residential Homes & Apartments</div>
             </div>
             <div class="motion-frame">
-                <img src="https://unsplash.com" alt="Plant, Machinery & Industrial Assets">
-                <div class="motion-caption">Plant, Machinery & Industrial Assets</div>
+                <img id="re-img-2" alt="Commercial Towers & Retail Spaces">
+                <div class="motion-caption">Commercial Towers & Retail Spaces</div>
             </div>
             <div class="motion-frame">
-                <img src="https://unsplash.com" alt="Property Management & EIA Consultancy">
-                <div class="motion-caption">Property Management & EIA Consultancy</div>
+                <img id="re-img-3" alt="Land, Estates & Property Management">
+                <div class="motion-caption">Land, Estates & Property Management</div>
             </div>
         </div>
     </section>
