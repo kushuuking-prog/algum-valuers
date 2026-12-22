@@ -220,20 +220,21 @@
     <section id="contact" class="cta-banner">
         <h2>Commission a Valuation or Consultation</h2>
         <p>Submit your instruction details below or contact our desk directly on <strong>+254 706 792 898</strong> for a prompt fee quotation and inspection schedule.</p>
-        <form id="quoteForm" action="https://formsubmit.co" method="POST">
-  <input type="hidden" name="_subject" value="New Valuation Quote Request - Algum Valuers Ltd">
-  <input type="hidden" name="_template" value="table">
-  <input type="hidden" name="_next" value="https://vercel.app">
+        <<form id="quoteForm" action="https://formsubmit.co" method="POST">
+            <input type="hidden" name="_subject" value="New Valuation Quote Request - Algum Valuers Ltd">
+            <input type="hidden" name="_template" value="table">
+            <input type="hidden" name="_captcha" value="false">
+            <input type="hidden" name="_next" value="https://vercel.app">
             <div class="form-grid">
                 <div class="field"><label>Full Name / Organization *</label><input type="text" name="Name" required placeholder="e.g. Jane Doe / Corporate Client"></div>
                 <div class="field"><label>Phone Number *</label><input type="tel" name="Phone" required placeholder="+254 7XX XXX XXX"></div>
             </div>
-            <div class="form-grid">
+            <div class="field-row form-grid">
                 <div class="field"><label>Email Address *</label><input type="email" name="Email" required placeholder="name@company.co.ke"></div>
                 <div class="field"><label>Service Required *</label><select name="Service" required><option value="">Select service...</option><option>Mortgage / Loan Security Valuation</option><option>Sale / Purchase / Market Valuation</option><option>Financial Reporting / Audit Valuation (IFRS)</option><option>Insurance Reinstatement Valuation</option><option>Plant, Machinery & Fleet Valuation</option><option>Property Management / Managing Agency</option><option>Environmental Impact Assessment (EIA / EA)</option><option>Statutory / Tax / Probate / Court Valuation</option></select></div>
             </div>
             <div class="form-grid">
-                <div class="field"><label>Property Location / LR Number *</label><input type="text" name="Location" required placeholder="e.g. Kilimani, Nairobi / LR No..."></div>
+                <div class="field"><label>Property Location (Optional LR No.) *</label><input type="text" name="Location" required placeholder="e.g. Kilimani, Nairobi / LR No..."></div>
                 <div class="field"><label>Asset / Property Category</label><select name="Property_Type"><option>Residential Property</option><option>Commercial / Office / Retail</option><option>Industrial / Warehouse</option><option>Vacant Land / Agricultural</option><option>Plant, Machinery & Motor Vehicles</option><option>Development Project (EIA / EA)</option></select></div>
             </div>
             <div class="field"><label>Instruction Scope & Timeline</label><textarea name="Details" rows="3" placeholder="Briefly describe the asset/property, valuation purpose, or preferred inspection date..."></textarea></div>
