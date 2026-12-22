@@ -205,9 +205,12 @@
     <section id="contact" class="cta-banner">
         <h2>Commission a Valuation or Consultation</h2>
         <p>Submit your instruction details below or contact our desk directly on <strong>+254 706 792 898</strong> for a prompt fee quotation and inspection schedule.</p>
-        <form class="quote-box" id="quoteForm" method="POST">
-            <input type="hidden" name="_subject" value="New Valuation Inquiry - Algum Valuers Ltd">
-            <input type="hidden" name="_captcha" value="false">
+        <form id="quoteForm" action="https://formsubmit.co" method="POST">
+  <!-- Optional: Customize the email subject & layout -->
+  <input type="hidden" name="_subject" value="New Valuation Quote Request - Algum Valuers Ltd">
+  <input type="hidden" name="_template" value="table">
+  <input type="hidden" name="_next" value="https://vercel.app">
+
             <div class="form-grid">
                 <div class="field"><label>Full Name / Organization *</label><input type="text" name="Name" required placeholder="e.g. Jane Doe / Corporate Client"></div>
                 <div class="field"><label>Phone Number *</label><input type="tel" name="Phone" required placeholder="+254 7XX XXX XXX"></div>
