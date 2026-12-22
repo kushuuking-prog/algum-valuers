@@ -303,41 +303,6 @@
         document.getElementById('re-img-2').src = 'https://' + host + path + '1486406146926-c627a92ad1ab' + query;
         document.getElementById('re-img-3').src = 'https://' + host + path + '1560518883-ce09059eeffa' + query;
     </script>
-if (window.location.search.indexOf('submitted=true') !== -1) {
-  document.getElementById('successBanner').style.display = 'block';
-}
-document.getElementById('quoteForm').addEventListener('submit', function(e) {
-  e.preventDefault();
-  var form = this;
-  var btn = form.querySelector('.btn-submit');
-  var originalText = btn.textContent;
-  btn.textContent = 'Sending Request...';
-  btn.disabled = true;
-
-  fetch('https://formsubmit.co', {
-    method: 'POST',
-    body: new FormData(form),
-    headers: { 'Accept': 'application/json' }
-  })
-  .then(function(response) {
-    if (response.ok) {
-      document.getElementById('successBanner').style.display = 'block';
-      form.reset();
-      document.getElementById('successBanner').scrollIntoView({ behavior: 'smooth', block: 'center' });
-    } else {
-      alert('Unable to send right now. Please reach our desk directly via WhatsApp or +254 706 792 898.');
-    }
-  })
-  .catch(function() {
-    alert('Network issue detected. Please check your connection or message us on WhatsApp.');
-  })
-  .finally(function() {
-    btn.textContent = originalText;
-    btn.disabled = false;
-  });
-});
-</body>
-</html>
 
 
 
