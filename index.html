@@ -253,6 +253,9 @@
     <section id="contact" class="cta-banner">
         <h2>Commission a Valuation or Consultation</h2>
         <p>Submit your instruction details below or contact our desk directly on <strong>+254 706 792 898</strong> for a prompt fee quotation and inspection schedule.</p>
+        <div id="successBanner" style="display: none; background: #ecfdf5; border: 1px solid #10b981; border-left: 5px solid #059669; color: #065f46; padding: 16px 20px; border-radius: 8px; margin-bottom: 24px; font-weight: 600; font-size: 0.95rem;">
+  ✓ Thank you. Your valuation / consultation request has been received by our desk. We will contact you shortly with a fee quotation and inspection schedule.
+</div>
         <form id="quoteForm" action="https://formsubmit.co" method="POST">
             <input type="hidden" name="_subject" value="New Valuation Quote Request - Algum Valuers Ltd">
             <input type="hidden" name="_template" value="table">
@@ -300,6 +303,9 @@
         document.getElementById('re-img-2').src = 'https://' + host + path + '1486406146926-c627a92ad1ab' + query;
         document.getElementById('re-img-3').src = 'https://' + host + path + '1560518883-ce09059eeffa' + query;
     </script>
+if (window.location.search.indexOf('submitted=true') !== -1) {
+  document.getElementById('successBanner').style.display = 'block';
+}
 </body>
 </html>
 
