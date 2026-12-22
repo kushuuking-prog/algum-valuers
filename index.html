@@ -86,8 +86,19 @@
         .footer-col > a:hover { color: var(--gold); transform: translateX(3px); }
         .copyright { text-align: center; border-top: 1px solid rgba(197, 155, 39, 0.25); padding-top: 24px; font-size: 0.82rem; font-weight: 500; letter-spacing: 0.03em; color: #94a3b8; }
         .whatsapp-float { position: fixed; bottom: 22px; right: 22px; background: var(--blue); color: var(--white); border: 2px solid var(--gold); padding: 12px 18px; border-radius: 50px; font-weight: 700; font-size: 0.92rem; text-decoration: none; z-index: 1100; display: flex; align-items: center; gap: 8px; }
-        @media (max-width: 860px) { nav ul { display: none; } .hero h1 { font-size: 2.1rem; } .brand img, .footer-logo .brand img { height: 76px; } .brand-title, .footer-logo .brand-title { font-size: 1.55rem; } .brand-sub, .footer-logo .brand-sub { font-size: 0.78rem; } .footer-grid { grid-template-columns: 1fr; } }
-                /* Crisp Corporate Body, Cards & Form Controls */
+        @media (max-width: 860px) {
+          nav ul { display: none; }
+          .hero h1 { font-size: 2.1rem; }
+          .brand img { height: 60px; max-width: 100px; }
+          .brand-title { font-size: 1.45rem; }
+          .brand-sub { font-size: 0.66rem; letter-spacing: 0.06em; }
+          footer { padding: 48px 4% 24px; }
+          .footer-grid { grid-template-columns: 1fr; gap: 28px; }
+          .footer-logo .brand { gap: 10px; }
+          .footer-logo .brand img { height: 54px; max-width: 88px; }
+          .footer-logo .brand-title { font-size: 1.35rem; }
+          .footer-logo .brand-sub { font-size: 0.65rem; letter-spacing: 0.05em; white-space: normal; }
+        }                /* Crisp Corporate Body, Cards & Form Controls */
         body { -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; color: #1e293b; }
         .why-card p, .service-card p, .about-content p { color: #334155; font-size: 0.96rem; line-height: 1.7; }
         .field input, .field select, .field textarea { font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; font-size: 0.94rem; color: #0f172a; transition: border-color 0.2s ease, box-shadow 0.2s ease; }
